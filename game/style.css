@@ -1,0 +1,27 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b1622;
+  min-height: 100%;
+}
+#stage {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #1d3a52 0%, #0b1622 62%);
+}
+#sheet {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: none;
+}
+#fallback {
+  display: none;
+  color: #d9e7f2;
+  font: 16px/1.5 system-ui, sans-serif;
+}
